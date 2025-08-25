@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html>
+   <head>
+     <meta charset="utf-8">
+     <title>Yu-Gi-Oh Power of Chaos: Yugi the Destiny</title>
+<style>
+i, em {
+  color:red;
+}
+
+h2::before {
+   content:"◆ ";
+   color:#457b9d;
+   font-size:1.2em;
+}
+
+h2 {
+background:linear-gradient(90deg, #e63946, #457b9d);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+h3 {
+   background-color:#f1faee;
+   padding:8px;
+   border-radius:8px;
+   color:#1d3557;
+}
+
+.container {
+   display:flex;
+   width:100%;
+   justify-content:center;
+}
+
+.coluna {
+   flex: 1;
+   padding:10px;
+   border: 1px solid #ccc;
+}
+
+dt {
+   font-weight:bold;
+   margin-top:10px;
+}
+
+dd {
+margin-left: 10px;
+}
+
+.yu-gi-oh-post h1 {
+   text-align:center;
+   color:#e63946;
+}
+
+.yu-gi-oh-post h2 {
+   border-left:6px solid #e63946;
+   padding-left:10px;
+   color:#333;
+}
+
+.card {
+   display:flex;
+   align-items:flex-start;
+   gap:20px;
+   margin-bottom:20px;
+}
+   
+.card img{
+   width: 150px;
+   height:auto;
+   border-radius:8px;
+}
+   
+.card .texto {
+   flex:1;
+}
+
+.card {
+   display:flex;
+   align-items:flex-start;
+   gap:20px;
+   border:2px solid #e63946;
+   border-radius:10px;
+   padding:10px;
+   background-color:#f8f8f8;
+}
+
+.zoom {
+   cursor:pointer;
+   transition:transform 0.3s ease;
+}
+
+.zoom:hover {
+   transform:scale(1.05);
+}
+
+.zoom:active {
+   position:fixed;
+   top:50%;
+   left:50%;
+   transform:translate(-50%,-50%) scale(2);
+   z-index:999;
+   max-width:90%;
+   max-height:90%;
+   box-shadow:0 0 20px rgba(0,0,0,0.7);
+}
+
+figcaption {
+  font-size: 16px;
+  padding-top: 5px;
+  background:rgba(0,0,0,0.05);
+  border-top:2px solid #457b9d;
+  text-align: center;
+  margin-top: 1px;
+  color: #444;
+  white-space:normal;
+  word-wrap:break-word;
+  overflow-wrap:break-word;
+}
+
+.side-caption img {
+  display:flex;
+  flex-wrap:wrap;
+  max-width:400px;
+}
+
+.side-caption img {
+  max-width:150px;
+  margin-right:10px;
+}
+
+.side-caption figcaption {
+  flex:1 1 200px;
+  font-size: 0.9em;
+  color:#333;
+}
+
+</style>
+   </head>
+<body>
+ <div class="yu-gi-oh-post">
+  <h1>Yu-Gi-Oh Power of Chaos: Yugi the Destiny</h1>
+    <h2>(Yu-Gi-Oh Poder do caos: Yugi o Destino)</h2>
+<p> Vamos dessecar o jogo mais popular e conhecido de Yu-Gi-Oh...  </p>
+    <h2>MENU PRINCIPAL</h2>
+<ul>
+      <li>Duel mods (<i>Modos de Duelos</i>)</li>
+         </ul>
+          <li>Single Duel (<i>Duelo Simples</i>)</li>
+          <li>Match Duel (<i>Partida de duelos</i>)</li>
+          <li>Replay mods (<i>Repetir modes</i>)</li>
+          <li>Tutorial (<i>Tutorial</i>)</li>
+         </ul>
+      <li>Deck Construction (<i>Construção de baralho</i>)</li>
+      <li>Card List (<i>Listas de Cartas</i>)</li>
+      <li>Options (<i>Opções</i>)</li>
+      <li>Quit Game (<i>Sair do Jogo</i>)</li>
+</ul>
+
+  <h3>Vamos ver o que o Yu-Gi está nos falando?</h3>
+
+  <p><q>Every deck has a chance to win, as long as you believe in the heart of the cards. Let’s duel!</q>
+      (<q><i>Todo baralho tem uma chance de vitória, é só você acreditar no coração das cartas. 
+      Vamos ao duelo!</i></q>)</p>
+
+  <p>I hope you've come prepared because it's time to duel !! (<i>Espero que você esteja preparado porque
+     é hora do duelo!!</i>)</p>
+
+  <p>Hmm, I wonder how strong your deck is... Actually, it doesn't matter because I will use all my skills 
+     to defeat you, no matter how many powerful cards you have in your deck!(<q><i>Hmm, estou curioso para saber
+     o quão forte é o seu deck...Na verdade, isso não importa, porque usarei todas as minhas habilidades 
+     para derrotá-lo, não importa quantas cartas poderosas você tenha no seu deck!</i></q>)</p>
+
+  <p><q>No, I lost!</q> (<q><i>Não, Eu perdi!</i></q>)</p>
+
+  <p>I guess you wanted to win much more than I did. It was a great duel! (<q><i>Acho que você queria vencer muito
+     mais do que eu. Foi um ótimo duelo!</i></q>)</p>
+
+  <p>You still need a lot of work to hone your dueling skills. You should start over and reconstruct your deck. 
+     (<q><i>Você ainda precisa trabalhar muito para aprimorar suas habilidades de duelo. Deve começar do zero e reconstruir
+     seu deck.</i></q>)</p>
+
+  <p>I’m proud of you! Your skills have greatly improved! I can see that you’ll make an excellent duelist! (<q><i>Estou 
+     orgulhoso de você! Suas habilidades melhoraram muito! Posso ver que você se tornará um duelista excelente!</i></q>)</p>
+
+  <p>Wow, you won... barely. But you pulled it out in the end because you never gave up! (<q><i>Uau, você venceu...por pouco.
+     Mas conseguiu no final porque nunca desistiu!</i></q>)</p>
+
+  <p>That was an excellent duel !! I'm lucky I was able to draw the right cards at the right time.
+     (<q><i>Esse foi um duelo excelente! Tive sorte de comprar as cartas certas na hora certa.</i></q>)</p>
+ 
+  <p>First go or Second go
+     (<i>Primeiro a jogar ou Segundo a jogar</i>)</p>
+
+    <h2>Cartas</h2>
+    <div class="container">
+       <div class="coluna">
+    <dl>
+     <div class="card">
+       <figure>
+     <img class="zoom" src="https://i.postimg.cc/RhVWHGcN/Trap-Hole.png" alt="Buraco de Armadilha" width="200">
+        <figcaption>Buraco de Armadilha</figcaption>
+       </figure>
+
+       <div class="texto">
+     <dt>01 - Trap Hole</dt>
+     <dd>Trap Card</dd>
+     <dd>If the ATK of a monster summoned try your opponed (excluding special Summon) is 1.000 point.</dd> 
+     <dd>[<i>Se o ataque de um monstro convocado de seu oponente for (excluindo invoção especial) de 1.000 pontos.</i>]</dd>
+     </div>
+      </div>
+    </dl>
+    
+    <dl>
+    <div class="card">
+       <figure>
+     <img class="zoom" src="https://i.postimg.cc/Jz9H2NW2/Witty-Phantom.png" alt="Fantasma Espirituoso" width="200">
+        <figcaption>Fantasma Espirituoso</figcaption>
+       </figure>
+
+       <div class="texto">
+     <dt>03 - Witty Phantom</dt>
+     <dd>[Fiend] [Demônio]</dd>
+     <dd>Dressed in a night-black tuxedo, this creature presides over the darkness.</dd>
+     <dd>(<i>Vestindo um smoking preto como a noite, esta criatura preside a escuridão.</i>)</dd>  
+     </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+       <figure>
+     <img class="zoom" src="https://i.postimg.cc/nzM89DXn/Graceful-Charity.png" alt="Caridade Graciosa" width="200">
+        <figcaption>Caridade Graciosa</figcaption>
+       </figure>
+
+       <div class="texto">
+     <dt>05 - Graceful Charity</dt>
+     <dd>Draw 3 cards from your Deck, then discard any 2 cards from your hand.</dd>
+     <dd>(<i>Peguei 3 cartas do seu baralho, e descate 2 cartas de sua escolha de suas mãos.</i>)</dd>
+     </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+       <figure>
+     <img class="zoom" src="https://i.postimg.cc/Z5cKr65N/Dragon-Zombie.png" alt="Dragão Zumbi" width="200">
+        <figcaption>Dragão Zumbi</figcaption>
+       </figure>
+
+       <div class="texto">
+     <dt>07 - Dragon Zombie</dt>
+     <dd>[Zombi] [Zumbi]</dd>
+     <dd>A dragon revived by sorcery. Its breath is highly corrosive</dd>
+     <dd>(<i>Um dragão revivido por feitiçaria. Seu hálito é altamente corrosivo.</i>) </dd>
+     </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+       <figure>
+     <img class="zoom" src="https://i.postimg.cc/L8N2qRxB/Beaver-Warrior.png" alt="Castor Guerreiro" width="200">
+        <figcaption>Castor Guerreiro</figcaption>
+       </figure>
+
+       <div class="texto">
+     <dt>09 - Beaver Warrior</dt>
+     <dd>[Beast Warrior] (Fera Guerreira)</dd>
+     <dd>What this creature lacks in size it makes up for in defense when batting in the prairie.</dd>
+     <dd>(<i>O que falta em tamanho a essa criatura compensa em defesa quando está rebatendo na padraria.</i>)</dd>
+     </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+       <figure>
+     <img class="zoom" src="https://i.postimg.cc/vZQGHDtZ/Celtic-Guardian.png" alt="Guartião Céltico" width="200">
+<figcaption>Guartião Céltico</figcaption>
+       </figure>
+
+       <div class="texto">
+     <dt>11 Celtic Guardian</dt>
+     <dd>[Warrior] [Guerreiro]</dd>
+     <dd>An elf who learned to wield a sword, he battles enemies with lightning-swift affacks.</dd>
+     <dd>(Um Elfo que aprendeu a manejar, ele enfrenta os inimigos com ataques rápidos como um relâmpago.)</dd>
+     </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+       <figure>
+     <img class="zoom" src="https://i.postimg.cc/T2DdtzPf/Curse-of-Dragon.png" alt="Maldição do Dragão" width="200">
+        <figcaption>Maldição do Dragão</figcaption>
+       </figure>
+
+       <div class="texto">
+     <dt>13 - Curse of Dragon</dt>
+     <dd>[Dragon] [Dragão]</dd>
+     <dd>A wicked dragon that taps into dark forces to execute a powerful attack.</dd>
+     <dd>(Um dragão maligno que canaliza forças sombrias para realizar um ataque poderoso.)</dd>
+     </div>
+      </div>    
+     </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/KYfFMbQD/Man-Eating-Treasure-Chest.png" alt="Baú do tesouro devorador de homens" width="200">
+        <figcaption>Baú do tesouro <br>devorador de homens</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>15 - Man-Eating Treasure Chest</dt>
+     <dd>[Fiend] [Demônio]</dd>
+     <dd>A monster disguised as a treasure chest that is known to attack the unwary adventurer.</dd>
+     <dd>(<i>Um monstro disfaçado de baú de tesouro, conhecido por atacar aventureiros desavisados.</i>)</dd>
+     </div>
+      </div>    
+     </dl>
+
+    <dl>
+    <div class="card">
+     <img class="zoom" src="" alt="Raigeki" width="200">
+       <div class="texto">
+     <dt>17 - Raigeki (Raigeki)</dt>
+     <dd>Destroys all of your opponent's monsters on the field.</dd> 
+     <dd>(Destrua todos os monstros de seu oponente no campo.)</dd>
+     </div>
+      </div>    
+     </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/T1pRxsVq/Neo-the-magic-Swordsman.png" alt="Neo o feiticeiro Espadachim" width="200">
+        <figcaption>Neo o feiticeiro<br>Espadachim</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>19 - Neo the Magic Swordsman</dt>
+     <dd>[Spellcaster] [Conjurador de feitiço] </dd>
+     <dd>A dimensional drifter who not only practices sorcery, but is also a sword and martial arts master.</dd>
+     <dd>(<i>Um errante dimensional que não apenas pratica a magia, mas também é mestre em espadas e artes marciais.</i>)</dd>
+     </div>
+      </div>    
+     </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/ZRmBTJnP/Winged-Dragon-Guardian-of-the-Fortress-1.png" alt="Dragão Alado, Guardião
+                                                                                                             da Fortaleza #1" width="200">
+        <figcaption>Dragão Alado,<br>Guardião da<br>Fortaleza #1</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>21 - Winged Dragon, Guardian of the Fortress #1</dt>
+     <dd>[Dragon] [Dragão]</dd>
+     <dd>A dragon commonly found guarding mountain fortresses, ts signature attack is a sweeping dive from out of the blue.</dd> 
+     <dd>(<i>Um dragão comumente encontrado guardando fortalezas nas montanhas. Seu ataque característico é um mergulho repentino
+          do céu.</i>) </dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/LX49C5hW/Pot-of-Creed.png" alt="Pote da Ganância" width="200">
+        <figcaption>Pote da Ganância</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>23 - Pot of Greed</dt>
+     <dd>Draw 2 cards from your Deck.</dd> 
+     <dd>(<i>Pegue duas cartas do seu baralho.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/j2PRC71L/Dark-Hole.png" alt="Buraco Negro" width="200">
+        <figcaption>Buraco Negro</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>25 - Dark Hole</dt>
+     <dd>Destroys all monsters on the field.</dd> 
+     <dd>(<i>Destrói todos os monsros do campo.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/h4yjYLL1/Skull-Red-Bird.png" alt="Pássaro de Crânio Vermelho" width="200">
+        <figcaption>Pássaro de Crânio<br>Vermelho</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>27 - Skull Red Bird</dt>
+     <dd>[Winged Beast] [Fera Alada]</dd>
+     <dd>This monster swoops down and attacks with a rain of knives stored in its wings.</dd> 
+     <dd>(<i>Este monstro mergulha e ataca com uma chuva de facas armazenadas em suas asas.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/bJ2hFnp3/Ansatsu.png" alt="Ansatsu" width="200">
+        <figcaption>Ansatsu</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>29 - Ansatsu</dt>
+     <dd>A silent and deadly warrior specializing in assassinations.</dd>
+     <dd>(<i>Um guerreiro silencioso e mortal, especializado em assassinatos.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Barão da Espada Demoníaca" width="200">
+        <figcaption>Barão da Espada<br>Demoníaca</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>31 - Baron of the Fiend Sword</dt>
+     <dd>[Fiend] [Demônio]</dd>
+     <dd>An aristocrat who wields a sword possessed by a malicious spirit that preys on the weak.</dd>
+     <dd>(<i>Um aristocrata que empunha uma espada possuída por um espírito maligno que ataca os fracos.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/6qgBphzs/Mystic-Clown.png" alt="Palhaço Místico" width="200">
+        <figcaption>Palhaço Místico</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>33 - Mystic Clown</dt>
+     <dd>[Fiend] [Demônio]</dd>
+     <dd>Nothing can stop the mad attack of this powerful creature.</dd> 
+     <dd>(Nada pode parar o ataque insano desta poderosa criatura.)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/Jzw1wPGZ/Monster-Reborn.png" alt="Ressurreição de Monstro" width="200">
+        <figcaption>Ressurreição de<br> Monstro</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>35 - Monster Reborn</dt>
+     <dd>Select 1 Monster Card from either your opponent's or your own Graveyard and place it on the field under your 
+         control in Attack or Defense Position (face-up). This is considered Special Summon</dd>
+     <dd>(Selecione 1 Carta de Monstro do Cemitério do seu oponente ou do seu próprio e coloque-a no campo sob seu controle
+         em Posição de Ataque ou Defesa (com a face para cima). Isso é considerado uma Invocação-Especial.)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/7h6L6hkz/Sorcerer-of-the-Doomed.png" alt="Feiticeiro dos Condenados" width="200">
+        <figcaption>Feiticeiro dos<br>Condenados</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>37 - Sorcerer of the Doomed</dt>
+     <dd>[Spelcaster] [Conjurador de feitiço]</dd>
+     <dd>A slave of the dark arts, this sorcerer is a master of life- extinguishing spells.</dd>
+     <dd>(Um escravo das artes das trevas, este feiticeiro é mestre em feitiços que extinguem a vida.)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/jjM0jXd8/Hane-Hane.png" alt="Hane-Hane" width="200">
+        <figcaption>Hane-Hane</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>39 - Hane-Hane</dt>
+     <dd>[Beast] [Fera]</dd>
+     <dd>FLIP: Select 1 Monster Card on the field (regardless of position) and return it to its owner's hand.</dd> 
+     <dd>(<i>VIRAR: Selecione um carta monstro do campo (independentemente da posição) e devolva para a mão do dono.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/VNmmvv9N/Metal-Dragon.png" alt="Dragão Metálico" width="200">
+        <figcaption>Dragão Metálico</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>41 - Metal Dragon</dt>
+     <dd>[Machine] [Máquina]</dd>
+     <dd>Steel Ogre Grotto #1+ Lesser Dragon</dd>
+     <dd>Fusão: Steel Ogre Grotto #1 + Dragão Menor.</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/9f5zpcd3/Sword-of-Dark-Destruction.png" alt="Espada da Escuridão Destruidora" width="200">
+        <figcaption>Espada da Escuridão<br>Destruidora</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>43 - Sword of Dark Destruction</dt>
+     <dd>A DARK monster equipped with this card increases its ATK by 400 points and decreases its DEF by 200 points.</dd> 
+     <dd>(<i>Um monstro do Tipo TREVAS equipado com esta carta aumenta seu ATK em 400 pontos e reduz sua DEF em 200 pontos.</i>)</dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Guerreiro M #2" width="200">
+        <figcaption>Guerreiro M #2</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>45 - M-Warrior #2</dt>
+     <dd>[Warrior] [Guerreiro]</dd>
+     <dd>Specializing in combination attacks, this warrior is equipped with a tough, magnetically coated armor.</dd> 
+     <dd>(<i>Especializado em ataques combinados, este guerreiro é equipado com uma armadura resistente revestida magneticamente.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Waboku" width="200">
+        <figcaption>Waboku</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>47 - Waboku</dt>
+     <dd>Any damage inflicted by an opponent's monster is decreased to O during the turn this card is activated.</dd>
+     <dd>(<i>Qualquer dano causado por um monstro do oponente é reduzido a zero durante o turno em que está carta for ativada.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Dragãozinho" width="200">
+        <figcaption>Dragãozinho</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>49 - Petit Dragon</dt>
+     <dd>[Dragon] [Dragão]</dd>
+     <dd>A very small dragon known for its vicious attacks.</dd>
+     <dd>(<i>Um dragão muito pequeno conhecido por seus ataques ferozes.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/1z7mdP65/Doma-the-Angel-of-Silence.png" alt="Doma o Anjo do Silêncio" width="200">
+        <figcaption>Doma o Anjo<br>do Silêncio</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>51 - Doma The Angel of Silence</dt>
+     <dd>[Fairy] [Fada]</dd>
+     <dd>This tairy rules over the end of existence.</dd> 
+     <dd>(Esta fada governa o fim da existência.)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/d0VQnDhx/Drag-n-Capture-Jar.png" alt="Jarro captura Dragão" width="200">
+        <figcaption>Jarro captura Dragão</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>53 - Dragon Capture Jar</dt>
+     <dd>All Dragon-Type monsters on the field are switched to Defense Position and remain in this position as long as this card is active.</dd>
+     <dd>(<i>Todos monstros do tipo dragão no campo são colocados em posição de Defesa e permanecem nessa posição enquanto esta carta estiver ativa.</i>)</dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Dragão de um olho com escudo" width="200">
+        <figcaption>Dragão de um olho<br>com escudo</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>55 - One-Eyed Shield Dragon</dt>
+     <dd>[Dragon] [Dragão]</dd>
+     <dd>This dragon wears a shield not only for its own protection, but also for ramming its enemies.</dd> 
+     <dd>(<i>Este dragão usa um escudo não apenas para sua própria proteção, mas também para atacar seus inimigos com investidas.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="" width="200">
+        <figcaption></figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt></dt>
+     <dd></dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="" width="200">
+        <figcaption></figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt></dt>
+     <dd></dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="" width="200">
+        <figcaption></figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt></dt>
+     <dd></dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="" width="200">
+        <figcaption></figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt></dt>
+     <dd></dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl>
+
+   </div>
+       <div class="coluna">
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/nzwJ31ys/Mammoth-Graveyard.png" alt="Cemitério de Mamutes" width="200">
+        <figcaption>Cemitério de Mamutes</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>02 - Mammoth Graveyard</dt>
+     <dd>[Dinosaur]  [Dinosauro]</dd>
+     <dd>A mammoth that protects the graves of its pack and is absolutely merciless wheri facing.</dd> 
+     <dd>(<i>Um mamute que protege os túmulos de sua matilha e é absolutamente implacável onde quer que esteja.</i>)</dd> 
+    </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/PJsjGqqh/Ancient-Elf.png" alt="Elfo Ancestral" width="200">
+       <figcaption>Elfo Ancestral<figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>04 - Ancient Eif</dt>
+     <dd>[SpellCaster] [Feitiçeiro]</dd>
+     <dd>This elf is rumored to have lived for thousands of years. He leads an army of spirits against his enemies.</dd> 
+     <dd>(<i>Dizem que esse Elfo viveu há milhares de anos. Ele lidera um exército de espíritos contra seus inimigos.</i>) </dd>
+     </div>
+      </div>
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/pTdvQS6b/Man-Eater-Bug.png" alt="Inseto devorador de homem" width="200">
+       <figcaption>Inseto devorador de <br> homem<figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>06 - Man-Eater Bug</dt>
+     <dd>[Insect] [Inseto]</dd>
+     <dd>FLIP: Destroys 1 monster on the field (regardless of position)</dd>
+     <dd>[<i>Virada: Destrói 01 monstro no campo (independente da posição).</i>]</dd>
+    </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/Kv1zh1QS/Silver-fang.png" alt="Presa Prateada" width="200">
+       <figcaption>Presa Prateada</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>08 - Silver Fang</dt>
+     <dd>[Beast] [Fera]</dd>
+     <dd>A snow wolf that's beautiful to the eye, but absolutely vicious in battle.</dd>
+     <dd>(<i>Um lobo de neve lindo aos olhos, mas absolutamente cruel em batalhas.</i>)</dd>
+    </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/VNqvZ2gJ/Summoned-Skull.png" alt="Crânio Convocado" width="200">
+       <figcaption>Crânio Convocado</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>10 - Summoned Skull</dt>
+     <dd>[Fiend] [Demônio]</dd>
+     <dd>A fiend with dark powers for confusing the enemy. Among the Fiend-Type monsters, this monster boasts considerable force.</dd>
+     <dd>(<i>Um demônio com poderes sombrios para confundir o inimigo. Entre os monstros do tipo demônio, esta criatura se destaca por 
+         sua força considerável.</i>)</dd>
+    </div>
+      </div>
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/Hs0pgb5N/Change-of-Heart.png" alt="Mudança de coração" width="200">
+       <figcaption>Mudança de coração</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>12 - Change of Heart</dt>
+     <dd>Select and control 1 opposing monster (regardless of position) on the field until the end of your turn.</dd> 
+     <dd>(Selecione e controle um monstro adversário (independente da posição) no campo até o final de seu turno.)</dd>
+     </div>
+      </div>    
+     </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/HxtJnF8q/Two-Pronged-Attack.png" alt="Ataque de duas pontas" width="200">
+       <figcaption>Ataque de duas<br>pontas</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>14 - Two-Pronged Attack</dt>
+     <dd>Select and destroy 2 of your monsters and 1 of your opponent's monsters.</dd>
+     <dd>(<i>Selecione e destrua dois de seus monstros e um monstro de seu oponente.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Força Espelhada" width="200">
+       <figcaption>Força Espelhada</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>16 - Mirror Force</dt>
+     <dd>When an opponent's monster attacks, negate the attack and destroy all opponent's monsters in Attack Position.</dd> 
+     <dd>(<i>Quando um monstro do oponente ataca, negue o ataque e destrua todos os monstros em posição de ataque do oponente.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/nVPF2Hxd/Mystical-Elf.png" alt="Elfa Mística" width="200">
+       <figcaption>Elfa Mística</figcaption>
+      </figure>
+
+       <div class="texto">
+     <dt>18 - Mystical Elf</dt>
+     <dd>[Spellcaster] [Conjurador de feitiço]</dd>
+     <dd>A delicate elf that lacks offense, but has a terrific defense backed by mystical power.</dd>
+     <dd>(Uma Elfa delicada que carece de ataque, mas possui uma defesa incrível sustentada por um poder místico.)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/76RF3Zz0/Giant-Soldier-of-Stone.png" alt="Soldado Gigante de Pedra" width="200">
+        <figcaption>Soldado Gigante<br>de Pedra</figcaption>
+      </figure>
+
+     <div class="texto">      
+     <dt>20 - Giant Soldier of Stone</dt>
+     <dd>[Rock] [Rocha]</dd>
+     <dd>A giant warrior made of stone. punch from this creature has earth- shaking results.</dd>
+     <dd>(<i>Um guerreiro gigante feito de pedra, um soco desta criatura tem resultados que fazem a terra tremer.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/XJTVV8QR/Dark-Margician.png" alt="Mago Negro" width="200">
+        <figcaption>Mago Negro</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>22 - Dark Magician</dt>
+     <dd>[Spellcaster] [Conjurador de feitiço]</dd>
+     <dd>The ultimate wizard in terms of attack and defense</dd> 
+     <dd>(<i>O mago supremo em termos de ataque e defesa.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/dtG0VbM4/Feral-Imp.png" alt="Imp Selvagem" width="200">
+        <figcaption>Imp Selvagem</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>24 - Feral Imp</dt>
+     <dd>[Fiend] [Demônio]</dd>
+     <dd>A playful little fiend that lurks in the dark, waiting to attack an unwary enemy.</dd>
+     <dd>(<i>Um pequeno demônio travesso que se esconde nas sombras, esperando para atacar um inimigo desavisado.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/VkbdnJbB/Swords-of-revealing-Light.png" alt="Espadas da luz Reveladora" width="200">
+        <figcaption>Espadas da luz<br>Reveladora</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>26 - Swords of Revealing Light</dt>
+     <dd>Counting from your opponent's turn, none of your opponent's monsters can attack for 3 turns of his/her own. When this card is
+         activated, opponent's face-down monsters at that time are turned face-up, but remain in Defense Position. Any effects the monsters
+         may have are immediately activated.</dd> 
+     <dd>(<i>Contando a partir do turno do seu oponente, nenhum dos monstros do seu oponente pode atacar durante 3 turnos dele/dela. Quando
+         esta carta é ativada, os monstros virados para baixo do oponente naquele momento são virados para cima, mas permanecem em Posição
+         de Defesa. Quaisquer efeitos que os monstros possam ter são ativados imediatamente.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/C1ZhTtHC/De-Spell.png" alt="Remoção de magia" width="200">
+        <figcaption>Remoção de magia</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>28 - De-Spell</dt>
+     <dd>Destroys 1 Spell Card on the field. If this card's target is face-down, flip it face-up. If the card is a Spell Card, it is destroyed. 
+         If not, it is returned to its face-down position The ripped card is not activated. </dd>
+     <dd>(<i>Destrói 1 Carta de Magia no campo. Se o alvo desta
+         carta estiver virado para baixo, vire-o para cima. Se a carta for uma Carta de Magia, ela é destruída. Caso contrário, ela retorna à sua
+         posição virada para baixo. A carta revelada não é ativada.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/SR2p3M4g/Lesser-Dragon.png" alt="Dragão Menor" width="200">
+        <figcaption>Dragão Menor</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>30 - Lesser Dragon</dt>
+     <dd>[Dragon] [Dragão]</dd>
+     <dd>A minor dragon incapable of breathing fire.</dd>
+     <dd>Um dragão pequeno incapaz de cuspir fogo.</dd>
+     </div>
+      </div>    
+    </dl>
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/sDGV0tD3/M-Warrior-1.png" alt="M-Guerreiro #1" width="200">
+        <figcaption>M-Guerreiro #1</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>32 - M-Warrior # 1</dt>
+     <dd>[Warrior] [Guerreiro]</dd>
+     <dd>Specializing in combination attacks, this warrior uses magnetism to block an enemy's escape.</dd>
+     <dd>(<i>Especializado em ataques combinados, este guerreiro usa magnetismo para bloquear a fulga do inimigo.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Exódia, o Proibido" width="200">
+        <figcaption>Exódia, o Proibido</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>34 - Exodia the Forbidden One</dt>
+     <dd>[Spellcaster] [Conjurador de feitiço]</dd>
+     <dd>An automatic victory can be declared by the player whose hand contains this card together with the Left Leg Right Leg 
+         Left Arm/Right Arm of the Forbidden One.</dd> 
+     <dd>(Uma vitória automática pode ser declarada pelo jogador cuja mão contenha esta carta junto com a Perna Esquerda, Perna
+          Direita, Braço Esquerdo e Braço Direito do Exódia, o Proibido.)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/hvyfbxrM/Trap-Master.png" alt="Mestre das Armadilhas" width="200">
+        <figcaption>Mestre das Armadilhas</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>36 - Trap Master</dt>
+     <dd>[Warrior] [Guerreiro]</dd>
+     <dd>FLIP: Destroys 1 Trap Card on the field. If this card's target is Tace down, Tip it face-up. If the card is a Trap Card, it is
+         destroyed. If not, it is returned to its face-down position. The flipped card.</dd>
+     <dd>(VIRAR: Destrói 1 Carta de Armadilha no campo. Se o alvo desta carta estiver virado para baixo, vire-o para cima. Se a carta for
+         uma Carta de Armadilha, ela é destruída. Caso contrário, ela retorna à sua posição virada para baixo. A carta virada não é ativada.)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/63H9DKvp/Polymerization.png" alt="Polimerização" width="200">
+        <figcaption>Polimerização</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>38 - Polymerization</dt>
+     <dd>Fuses 2 or more Fusion-Material Monsters to form a new Fusion Monster. </dd>
+     <dd>(<i>Funde dois ou mais monstro de Matéria de fusão para formar um novo monstro de fusão.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/bvkScZyN/Yami.png" alt="Yami" width="200">
+        <figcaption>Yami</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>40 - Yami</dt>
+     <dd>Increases the ATK and DEF of all Fiend and Spellcaster-Type monsters by 200 points. Also decreases the ATK and DEF of all Fairy-Type monsters
+         by 200 points.</dd>
+     <dd>(Aumenta o ATK e a DEF de todos os monstros do tipo Demônio e Feiticeiro em 200 pontos. Também reduz o ATK e a DEF de todos os monstros do tipo
+          Fada em 200 pontos.)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/Y9t958Db/Steel-Ogre-Grotto-1.png" alt="Grota do Ogro de Aço #1" width="200">
+        <figcaption>Grota do Ogro de Aço #1</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>42 - Steel Ogre Grotto #1</dt>
+     <dd>[Machine] [Máquina]</dd>
+     <dd>A steel idol worshipped in the Land of Machines.</dd> 
+     <dd>(<i>Um ídolo de aço venerado na Terra das Máquinas.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Espinhos do Mundo das Sombras" width="200">
+        <figcaption>Espinhos do Mundo<br>das Sombras</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>44 - Beastrld Thorns</dt>
+     <dd>Plant [Planta]</dd>
+     <dd>A thorny plant found in the darklands that wraps itself around any unwary traveler.</dd> 
+     <dd>(<i>Uma planta espinhosa encontrada nas terras sombrias que se enrola em qualquer viajante desatento.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Tubarão Branco" width="200">
+        <figcaption>Tubarão Branco</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>46 - Great White</dt>
+     <dd>[Fish] [Peixe]</dd>
+     <dd>A giant white shark with razor-sharp teeth.</dd> 
+     <dd>(<i>Um gigante tubarão branco com dentes afiados como navalhas.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="https://i.postimg.cc/qq5vCrJ5/Sogen.png" alt="Sogen" width="200">
+        <figcaption>Sogen</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>48 - Sogen</dt>
+     <dd>Increases the ATK and DEF of all Beast-Warrior and Warrior Type monsters by 200 points.</dd>
+     <dd>(<i>Aumenta o Ataque e a Defesa de todos os monstros do tipo Fera-Guerreira e Guerreiro em 200 pontos.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Dian Keto" width="200">
+        <figcaption>Dian Keto,<br>o Mestre da Cura</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>50 - Dian Keto the Cure Master</dt>
+     <dd>Increases your Life Points by 1000 points.</dd>
+     <dd><i>(Aumenta seus pontos de vida em 1000.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+    
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Kuriboh" width="200">
+        <figcaption>Kuriboh</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>52 - Kuriboh</dt>
+     <dd>[Fiend] [Demônio]</dd>
+     <dd>Discard this card from your hand to the Graveyard to make the damage inflicted to your Life Points by 1 opponent's
+         monster 0. This effect must be activated during your opponent's Battle Phase.</dd> 
+     <dd>(Descarte esta carta da sua mão para o Cemitério para reduzir a 0 o dano causado aos seus Pontos de Vida por 1 monstro do oponente.
+          Este efeito deve ser ativado durante a Fase de Batalha do seu oponente.)</dd>
+     </div>
+      </div>    
+    </dl>   
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Anti-Raigeki" width="200">
+        <figcaption>Anti-Raigeki</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>54 - Anti-Raigeki</dt>
+     <dd>When your opponent activates "Raigeki", all of your opponent's monsters are destroyed in place of your own.</dd>
+     <dd>(<i>Quando o seu oponente ativar “Raigeki”, todos os monstros de seu oponente são destruidos no lugar dos seus.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="Alcançe das Garras" width="200">
+        <figcaption>Alcançe das Garras</figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt>56 - Claw Reacher</dt>
+     <dd>[Fiend] [Demônio]</dd>
+     <dd>Stretching arms and razor-sharp claws make this monster a formidable opponent.</dd> 
+     <dd>(<i>Braços alongados e garras afiadas como navalhas tornam esse monstro um oponente formidável.</i>)</dd>
+     </div>
+      </div>    
+    </dl>
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="" width="200">
+        <figcaption></figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt></dt>
+     <dd></dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl> 
+
+
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="" width="200">
+        <figcaption></figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt></dt>
+     <dd></dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl>    
+       
+    <dl>
+    <div class="card">
+      <figure>
+     <img class="zoom" src="" alt="" width="200">
+        <figcaption></figcaption>
+      </figure>
+
+     <div class="texto">       
+     <dt></dt>
+     <dd></dd>
+     <dd></dd>
+     </div>
+      </div>    
+    </dl>
+
+</div>
+       
+   </div>
+</body>
+</html>
